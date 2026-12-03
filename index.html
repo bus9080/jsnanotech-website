@@ -4,21 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>JS Nanotechnologies</title>
+<title>JS Nanotechnologies | PET barrier masterbatch, quantum-dot tests and nanosensors</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="JS Nanotechnologies: nanoparticles, spintronics and sensors for packaging, cell detection, nanoscale metrology and breast health.">
+<meta name="description" content="JS Nanotechnologies makes a nano-additive masterbatch for monolayer PET bottles designed for PET recycling, plus quantum-dot food-safety and diagnostic tests and nanoscale sensors. Factory in Daye, Hubei, opening March 2027.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JS Nanotechnologies">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://www.jsnanotech.com/">
-<meta property="og:title" content="JS Nanotechnologies">
-<meta property="og:description" content="JS Nanotechnologies: nanoparticles, spintronics and sensors for packaging, cell detection, nanoscale metrology and breast health.">
+<meta property="og:title" content="JS Nanotechnologies | PET barrier masterbatch, quantum-dot tests and nanosensors">
+<meta property="og:description" content="JS Nanotechnologies makes a nano-additive masterbatch for monolayer PET bottles designed for PET recycling, plus quantum-dot food-safety and diagnostic tests and nanoscale sensors. Factory in Daye, Hubei, opening March 2027.">
 <meta property="og:image" content="https://www.jsnanotech.com/img/logo.png">
 <meta property="og:image:alt" content="JS Nanotechnologies logo">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="JS Nanotechnologies">
-<meta name="twitter:description" content="JS Nanotechnologies: nanoparticles, spintronics and sensors for packaging, cell detection, nanoscale metrology and breast health.">
+<meta name="twitter:description" content="JS Nanotechnologies makes a nano-additive masterbatch for monolayer PET bottles designed for PET recycling, plus quantum-dot food-safety and diagnostic tests and nanoscale sensors. Factory in Daye, Hubei, opening March 2027.">
 <link rel="canonical" href="https://www.jsnanotech.com/">
+<link rel="alternate" hreflang="en" href="https://www.jsnanotech.com/">
+<link rel="alternate" hreflang="ko" href="https://www.jsnanotech.com/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.jsnanotech.com/zh/">
+<link rel="alternate" hreflang="ja" href="https://www.jsnanotech.com/ja/">
+<link rel="alternate" hreflang="x-default" href="https://www.jsnanotech.com/">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -694,7 +699,7 @@ footer p{max-width:70ch}
     document.querySelectorAll("nav a").forEach(function(a){
       if(a.getAttribute("href")==="#"+h) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
     });
-    document.title = h==="home" ? "JS Nanotechnologies" : titles[h]+" · JS Nanotechnologies";
+    document.title = h==="home" ? "JS Nanotechnologies | PET barrier masterbatch, quantum-dot tests and nanosensors" : titles[h]+" · JS Nanotechnologies";
     if(pendingJump){ var el=document.getElementById(pendingJump); pendingJump=null; if(el){ el.scrollIntoView(); return; } }
     window.scrollTo(0,0);
   }
@@ -713,8 +718,16 @@ footer p{max-width:70ch}
     try{ localStorage.setItem("jsn-lang",l); }catch(e){}
   }
   document.querySelectorAll(".lang button").forEach(function(b){ b.addEventListener("click",function(){ setLang(b.dataset.set); }); });
+  // Language pages: / (English), /ko/, /zh/, /ja/ are built from this file by tools/build_lang_pages.py.
+  var LANG_PATH={en:"/",ko:"/ko/",zh:"/zh/",ja:"/ja/"};
+  var pageLang=document.documentElement.getAttribute("data-page-lang");
+  document.querySelectorAll(".lang button").forEach(function(b){ b.addEventListener("click",function(){
+    var t=LANG_PATH[b.dataset.set];
+    if(t && location.protocol.indexOf("http")===0 && location.pathname!==t && (pageLang || b.dataset.set!=="en")){ location.href=t+location.hash; }
+  }); });
   var saved=null;
   try{ saved=localStorage.getItem("jsn-lang"); }catch(e){}
+  if(pageLang) saved=pageLang;
   if(!saved){ var n=(navigator.language||"").toLowerCase(); saved = n.indexOf("ko")===0 ? "ko" : (n.indexOf("zh")===0 ? "zh" : (n.indexOf("ja")===0 ? "ja" : "en")); }
   setLang(saved);
   // Secure deck links (DocSend or Papermark). Replace "" with each link; one link per deck and language.
