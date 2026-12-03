@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /decks/
+Disallow: /deck/
 
 Sitemap: https://www.jsnanotech.com/sitemap.xml
