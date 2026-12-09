@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # deck id -> (key name, path pattern under the pitch-deck folder; {L} = EN/KO/ZH/JA)
 DECKS = {
     "company": ("gated", "company/JSNano_Company_Pitch_Deck_{L}.pdf"),
-    "pet-ir": ("gated", "IR_PET/JSNano_IR_PET_{L}.pdf"),
+    "pet-ir": ("gated", "IR_PET/JSNano_IR_Masterbatch_{L}.pdf"),
     "qd-ir": ("gated", "IR_QD/JSNano_IR_QD_{L}.pdf"),
     "nem-ir": ("gated", "IR_NEM/JSNano_IR_NEM_{L}.pdf"),
     "pet-product": ("public", "Bottle/JSNano_SiOxPS_PET_Bottle_Pitch_Deck_{L}.pdf"),
